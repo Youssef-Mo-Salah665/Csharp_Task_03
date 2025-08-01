@@ -1,0 +1,15 @@
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\bin\Debug\net5.0\Day3Taske.exe
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\bin\Debug\net5.0\Day3Taske.deps.json
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\bin\Debug\net5.0\Day3Taske.runtimeconfig.json
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\bin\Debug\net5.0\Day3Taske.runtimeconfig.dev.json
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\bin\Debug\net5.0\Day3Taske.dll
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\bin\Debug\net5.0\Day3Taske.pdb
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\obj\Debug\net5.0\Day3Taske.GeneratedMSBuildEditorConfig.editorconfig
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\obj\Debug\net5.0\Day3Taske.AssemblyInfoInputs.cache
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\obj\Debug\net5.0\Day3Taske.AssemblyInfo.cs
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\obj\Debug\net5.0\Day3Taske.csproj.CoreCompileInputs.cache
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\obj\Debug\net5.0\Day3Taske.dll
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\obj\Debug\net5.0\refint\Day3Taske.dll
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\obj\Debug\net5.0\Day3Taske.pdb
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\obj\Debug\net5.0\Day3Taske.genruntimeconfig.cache
+F:\EYouth X DEPI\C#\Day03\C#Taske_03\Day3TaskeSolution\Day3Taske\obj\Debug\net5.0\ref\Day3Taske.dll
